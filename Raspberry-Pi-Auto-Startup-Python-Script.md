@@ -6,7 +6,7 @@ Source: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-sta
 sudo nano launcher.sh
 ```
 2.Enter the script in the program
-```
+```python
 #!/bin/sh
 # launcher.sh
 # navigate to home directory, then to this directory, then execute python script, then back home
