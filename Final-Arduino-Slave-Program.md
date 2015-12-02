@@ -1,5 +1,5 @@
 
-```rupy
+```C++
 #include<Wire.h>
 
 #define SLAVE_ADDRESS 0x18
