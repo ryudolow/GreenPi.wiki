@@ -18,7 +18,7 @@ Below are all the required setup to make the system works.
 
 ##Raspberry PI 2 Configuration
 * Configure Raspberry Pi 2 for Ubidots. ([Links](Configure-your-Raspberry-Pi-to-use-Ubidots-Python-API-Client))
-* Configure Raspberry Pi 2 for I2C Communication
+* Configure Raspberry Pi 2 for I2C Communication ([Links](Configure-Raspberry-Pi-2-for-I2C-Communication))
 * Run Ubidots GreenPi Client Program
 * Auto Startup Python Script  ([Links](Raspberry-Pi-Auto-Startup-Python-Script))
 
