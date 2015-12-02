@@ -74,6 +74,7 @@ double GetTemp(void)
 }
 ```
 2. Wire Up the connection in below configuration
+You may refer to Arduino and Raspberry Pi2 Pins Layout ([Links](Raspberry-Pi-2-and-Arduino-Uno-Pins-Layout))
 ```
 RPI               Arduino (Uno/Duemillanove)
 --------------------------------------------
