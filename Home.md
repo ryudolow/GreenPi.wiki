@@ -3,7 +3,6 @@
 
 ## A) Setup Raspberry PI 2 
 
-
 ###Launch Python script on startup
 source: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
 
