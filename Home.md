@@ -4,7 +4,7 @@
 ## A) Setup Raspberry PI 2 
 
 ### Auto Startup Python Script  
-[Link Text](URL_to_wiki)
+[Links](Raspberry-Pi-Auto-Startup-Python-Script)
 ## B) Setup Arduino Uno
 
  
