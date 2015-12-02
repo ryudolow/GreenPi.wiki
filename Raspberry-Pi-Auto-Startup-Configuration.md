@@ -34,6 +34,7 @@ cd
 mkdir logs
 ```
 8.Add to your crontab
+
 crontab is a background (daemon) process that lets you execute scripts at specific times. It's essential to Python and Raspberry Pi. The details are confusing, as is often the case with Linux. Once I got the hang of the format, I've found it to be incredibly easy to use.
 ```
 sudo crontab -e
