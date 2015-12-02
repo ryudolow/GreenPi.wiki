@@ -1,5 +1,5 @@
 # Raspberry PI 2 Pins Layout
-![](http://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-4-309126/GPIO_Pi2.png)
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/GPIO_Pi2_zpsr6dm07mb.png)
 
 # Arduino Uno R3 Pins Layout
-![](http://icircuit.net/wp-content/uploads/2014/09/Arduino-uno.png)
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Arduino-uno_zpsntcfvjf8.png)
