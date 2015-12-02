@@ -1,4 +1,6 @@
-Sources: http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
+Sources: 
+* http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
+* http://www.imediabank.com/Docs-and-Samples/gpio-script/i2c
 
 ##STEP 1 - Enable i2C
 1.Type below command to launch the raspi-config utility.
