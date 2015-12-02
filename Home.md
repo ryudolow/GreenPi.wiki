@@ -1,10 +1,10 @@
 # Welcome to the GreenPi wiki!
 
 
-# A) Setup Raspberry PI 2 
+## A) Setup Raspberry PI 2 
 
 
-##Launch Python script on startup
+###Launch Python script on startup
 source: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
 
 1. At the home directory, create a shell script
@@ -58,6 +58,6 @@ cd logs
 cat cronlog
 ```
 
-# B) Setup Arduino Uno
+## B) Setup Arduino Uno
 
  
