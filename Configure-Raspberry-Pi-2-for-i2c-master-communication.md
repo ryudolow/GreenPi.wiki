@@ -82,7 +82,7 @@ pi@raspberrypi ~ $ sudo i2cdetect -y 1
 ```
 3.This shows that I’ve got one device connected and its address is 0x18 hexadecimal.
 
-##Step 4 – First Raspberry Pi i2c Master Python Program
+##Step 5 – First Raspberry Pi i2c Master Python Program
 1. Create a new file at raspberry home directory
 ```
 sudo nano testi2C.py
