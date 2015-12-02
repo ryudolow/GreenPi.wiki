@@ -8,11 +8,14 @@ sudo raspi-config
 ![](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2014/08/raspi_config_spi_05.png)
 2.Now complete the following steps :
 *Select “8 Advanced Options”
+
 *Select “A7 I2C”
+
 *Select “Yes”
 
 3.The screen will ask if you want the interface to be enabled :
 *Select “Yes”
+
 *Select “Ok”
 
 4.The screen will ask if you want the module to be loaded by default :
@@ -20,6 +23,7 @@ sudo raspi-config
 
 5.The screen will state the module will be loaded by default :
 *Select “Ok”
+
 *Select “Finish” to return to the command line
 
 6.When you next reboot the I2C module will be loaded.
