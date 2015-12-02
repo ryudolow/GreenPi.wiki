@@ -16,6 +16,7 @@ sudo python ubidotsClient.py
 cd /
 ```
 3.Ctrl-X, Return to save.
+
 4.Make the script executable
 ```
 sudo chmod 755 launcher.sh
