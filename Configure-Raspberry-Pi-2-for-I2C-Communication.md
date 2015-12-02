@@ -1,6 +1,6 @@
 Sources: http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
 
-##STEP 1 Enable i2C
+##STEP 1 - Enable i2C
 1.Type below command to launch the raspi-config utility.
 ```
 sudo raspi-config
@@ -24,7 +24,7 @@ sudo raspi-config
 
 6.When you next reboot the I2C module will be loaded.
 
-##Step 2 Manually Edit Module File
+##Step 2 - Manually Edit Module File
 1.Next we need to edit the modules file using :
 ```
 sudo nano /etc/modules
