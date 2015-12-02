@@ -73,3 +73,9 @@ double GetTemp(void)
  return (t);
 }
 ```
+2. Wire Up the connection in below configuration
+| :------------ | :------:| :------------|
+| RPI 2         |    |  Arduino Uno|
+| GPIO 0 (SDA)  |<-->|  Pin 4 (SDA)|
+| GPIO 1 (SCL) |<-->|  Pin 5 (SCL)|
+| Ground       |<-->|  Ground|
