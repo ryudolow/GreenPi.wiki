@@ -55,8 +55,6 @@ sudo reboot
 11. If it doesn't work, check out the log file:
 ```
 cd logs
-```
-```
 cat cronlog
 ```
 
