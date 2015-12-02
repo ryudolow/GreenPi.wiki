@@ -16,7 +16,7 @@ Below are all the required setup to make the system works.
 * Box Design for Project
 
 i.Eight Output Relay Board Mounting
-![](http://s1078.photobucket.com/user/Alex_Low_Wai_Yee/media/8%20Output%20Relay_zpsittum9jx.jpg.html)
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/8%20Output%20Relay_zpsittum9jx.jpg)
 
 ii.Raspberry PI 2 and Arduino Uno Mounting
 ![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Raspberry%20Pi2%20and%20Arduino_zpsapqlazrw.jpg)
