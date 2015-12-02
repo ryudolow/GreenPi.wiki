@@ -14,6 +14,7 @@ Below are all the required setup to make the system works.
 ([Links](  ))
 ##Raspberry PI 2 and Arduino Connection
 * Box Design for Project
+* Raspberry PI 2 and Arduino Pins Layout ([Links](Raspberry-Pi-2-and-Arduino-Uno-Pins-Layout))
 * Hardware Connection
 
 ##Raspberry PI 2 Configuration
