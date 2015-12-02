@@ -1,5 +1,5 @@
 ###Launch Python script on startup
-source: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
+Source: http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
 
 1.At the home directory, create a shell script
 ```
