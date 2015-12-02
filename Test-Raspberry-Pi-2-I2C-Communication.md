@@ -1,3 +1,9 @@
+# Configure Raspberry Pi As Master Device
+1. Create a new file at raspberry home directory
+```
+sudo nano testi2C.py
+```
+2. Copy and paste below codes
 ```
 import smbus
 import time
@@ -31,3 +37,9 @@ while True:
 	print “Arduino: Hey RPI, I received a digit “, number
 
 ```
+
+3.Run the code
+```
+sudo python testi2C.py
+```
+
