@@ -18,14 +18,14 @@ Below are all the required setup to make the system works.
 
 ##Raspberry PI 2 Configuration
 * Configure Raspberry Pi 2 for Ubidots. ([Links](Configure-your-Raspberry-Pi-to-use-Ubidots-Python-API-Client))
-* Configure Raspberry Pi 2 for I2C Communication ([Links](Configure-Raspberry-Pi-2-for-I2C-Communication))
-* Run Ubidots GreenPi Client Program
-* Auto Startup Python Script  ([Links](Raspberry-Pi-Auto-Startup-Python-Script))
+* Configure Raspberry Pi 2 for I2C Communication. ([Links](Configure-Raspberry-Pi-2-for-i2c-master-communication))
+* Run Ubidots GreenPi Client Program.
+* Auto Startup Python Script. ([Links](Raspberry-Pi-Auto-Startup-Python-Script))
 
 ##Arduino Uno
-* Configure i2C Communication
-* Run i2C data acquisition and relay control program 
+* Configure i2C Communication. ([Links](Configure-Arduino-i2c-Slave-Communication))
+* Run i2C data acquisition and relay control program.
 
 ##i2c Testing
-* Test Arduino i2c slave communication ([Links](Configure-Arduino-i2c-Slave-Communication))
-* Test Raspberry PI 2 i2c slave Communication ([Links](Configure-Raspberry-Pi-2-for-i2c-master-communication))
+* Test Arduino i2c slave communication. ([Links](Configure-Arduino-i2c-Slave-Communication))
+* Test Raspberry PI 2 i2c slave Communication. ([Links](Configure-Raspberry-Pi-2-for-i2c-master-communication))
