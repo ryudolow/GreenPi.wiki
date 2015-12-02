@@ -45,4 +45,5 @@ test_variable.save_value({'value':test_value})
 ```
 sudo python ubi-testTransmitt.py
 ```
-4.End
+4.You should be able to view see the updated graph of sensors.
+![](http://ubidots.com/docs/_images/raspi-post.png)
