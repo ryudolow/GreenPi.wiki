@@ -42,7 +42,7 @@ sudo crontab -e
 
 9.Now, enter the line:
 ```
-@reboot sh /home/pi/bbt/launcher.sh >/home/pi/logs/cronlog 2>&1
+@reboot sh /home/pi/launcher.sh >/home/pi/logs/cronlog 2>&1
 ```
 10.Unplug the power or just type in:
 ```
