@@ -18,3 +18,12 @@
 5.Fill in Datasource information
 
 ![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step5_zpswkkomvv8.png)
+
+6.Create the Datasource information
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step6_zps7ols55xq.png)
+
+7.Datasource is created
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step7_zpsnlcwjaje.png)
+
