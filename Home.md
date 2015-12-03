@@ -15,11 +15,11 @@ Below are all the required setup to make the system works.
 ##Raspberry PI 2 and Arduino Connection
 * Box Design for Project
 
-i.Eight Output Relay Board Mounting
-![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/8%20Output%20Relay_zpsittum9jx.jpg)
+1.Eight Output Relay Board Mounting
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/RelayampBuzzer_zpsxn12zgqh.png)
 
-ii.Raspberry PI 2 and Arduino Uno Mounting
-![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Raspberry%20Pi2%20and%20Arduino_zpsapqlazrw.jpg)
+2.Raspberry PI 2 and Arduino Uno Mounting
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Raspberry%20Pi%202%20and%20Arduino_zpsfiosmoi0.png)
 
 * Raspberry PI 2 and Arduino Pins Layout ([Links](Raspberry-Pi-2-and-Arduino-Uno-Pins-Layout))
 
