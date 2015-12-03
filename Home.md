@@ -10,8 +10,9 @@ Below are all the required setup to make the system works.
 * Lots of interface cables
 * Moisture Sensor ([Links](https://www.sparkfun.com/products/13322))
 
-##Ubidots Frontend Configuration
-([Links](  ))
+##Ubidots Frontend Configuration ([Links](  ))
+1. Ubidots Graph Analysis ([Links](Ubidots-Graph-Analysis))
+
 ##Raspberry PI 2 and Arduino Connection
 * Box Design for Project
 
