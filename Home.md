@@ -29,6 +29,8 @@ Below are all the required setup to make the system works.
 
 * Hardware Connection
 
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Hardware%20Connection_zpsoqxbynlz.png)
+
 ##Raspberry PI 2 Configuration
 * Configure Raspberry Pi 2 for Ubidots. ([Links](Configure-your-Raspberry-Pi-to-use-Ubidots-Python-API-Client))
 * Configure Raspberry Pi 2 for I2C Communication. ([Links](Configure-Raspberry-Pi-2-for-i2c-master-communication))
