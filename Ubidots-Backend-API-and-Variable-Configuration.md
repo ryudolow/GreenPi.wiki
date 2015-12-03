@@ -27,3 +27,20 @@
 
 ![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step7_zpsnlcwjaje.png)
 
+8.Click on the datasource to create the variable.
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step8_zps5sixfuv5.png)
+
+9.Fill in the variable details
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step9_zpsyacnaip0.png)
+
+10.Choose Normal for type
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step10_zpsku172kwn.png)
+
+11.Copy down the ID for the varible. It is used for later for Raspberry PI 2 python programs.
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/Step11_zpsafqwecaf.png)
+
+12.End of API and Variable creation
