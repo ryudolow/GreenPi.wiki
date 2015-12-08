@@ -37,8 +37,8 @@ Below are all the required setup to make the system works.
 * Run Ubidots GreenPi Client Program.([Links](Final-Raspberry-Pi-2-Python-Program))
 * Auto Startup Python Script. ([Links](Raspberry-Pi-Auto-Startup-Python-Script))
 
-##Arduino Uno
-* Configure i2C Communication. ([Links](Configure-Arduino-i2c-Slave-Communication))
+##Arduino Uno Configuration
+* Configure i2C Communication and testing. ([Links](Configure-Arduino-i2c-Slave-Communication))
 * Run i2C data acquisition and relay control program.([Links](Final-Arduino-Slave-Program))
 
 ##i2c Testing
