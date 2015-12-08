@@ -7,7 +7,7 @@ Moisture Threshold : 120
 Email Alert Frequency : 100 secs (For demonstration)
 *Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.
 
-```::ruby
+```python
 Requesting Ubidots token
  Arduino:Moisture_Level:  113
 Sprinkler Off
@@ -18,9 +18,11 @@ Sprinkler Off
  Arduino:Moisture_Level:  113
 Sprinkler Off
  Arduino:Moisture_Level:  191         
-Alert Sent: Alert Delay Counting Started    #Moisture level exceeded threshold. Email sent. Alert counter is started.
+Alert Sent: Alert Delay Counting Started    
+          #Moisture level exceeded threshold. Email sent. Alert counter is started.
 Alert Delay Counting:  3.24293804169   
-Sprinkler On :  1  sec                      #Moisture level exceed threshold. Sprinkler is triggered.
+Sprinkler On :  1  sec                      
+            #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  188
 Sprinkler On :  2  sec
 Mosture:  186
@@ -39,8 +41,10 @@ Mosture:  182
 Sprinkler On :  9  sec
 Mosture:  182
  Arduino:Moisture_Level:  182
-Alert Delay Counting:  30.1910159588          #Alert counter continued. No alert sent.
-Sprinkler On :  1  sec                        #Moisture level exceed threshold. Sprinkler is triggered.
+Alert Delay Counting:  30.1910159588          
+           #Alert counter continued. No alert sent.
+Sprinkler On :  1  sec                        
+           #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  182
 Sprinkler On :  2  sec
 Mosture:  182
@@ -59,8 +63,10 @@ Mosture:  181
 Sprinkler On :  9  sec
 Mosture:  181
  Arduino:Moisture_Level:  181
-Alert Delay Counting:  57.0350439548      #Alert counter continued. No alert sent.
-Sprinkler On :  1  sec                    #Moisture level exceed threshold. Sprinkler is triggered.
+Alert Delay Counting:  57.0350439548      
+        #Alert counter continued. No alert sent.
+Sprinkler On :  1  sec                    
+        #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  181
 Sprinkler On :  2  sec
 Mosture:  181
@@ -79,8 +85,10 @@ Mosture:  180
 Sprinkler On :  9  sec
 Mosture:  180
  Arduino:Moisture_Level:  180
-Alert Delay Counting:  83.8826398849      #Alert counter continued. No alert sent.
-Sprinkler On :  1  sec                    #Moisture level exceed threshold. Sprinkler is triggered.
+Alert Delay Counting:  83.8826398849      
+          #Alert counter continued. No alert sent.
+Sprinkler On :  1  sec                    
+          #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  180
 Sprinkler On :  2  sec
 Mosture:  180
@@ -99,9 +107,12 @@ Mosture:  179
 Sprinkler On :  9  sec
 Mosture:  179
  Arduino:Moisture_Level:  179               
-Alert Delay Counting:  110.834161997                      #Alert counter More than 100 secs.
-Alert Delay Counting Ended. Waiting to send Alert Again   #Alert counter stop. Waiting to send alert.
-Sprinkler On :  1  sec                                    #Moisture level exceed threshold. Sprinkler is triggered.
+Alert Delay Counting:  110.834161997                      
+          #Alert counter More than 100 secs.
+Alert Delay Counting Ended. Waiting to send Alert Again   
+          #Alert counter stop. Waiting to send alert.
+Sprinkler On :  1  sec                                    
+          #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  179
 Sprinkler On :  2  sec
 Mosture:  178
@@ -120,9 +131,11 @@ Mosture:  178
 Sprinkler On :  9  sec
 Mosture:  178
  Arduino:Moisture_Level:  178
-Alert Sent: Alert Delay Counting Started        #Alert counter started again. Sent alert
+Alert Sent: Alert Delay Counting Started        
+         #Alert counter started again. Sent alert
 Alert Delay Counting:  3.18755197525
-Sprinkler On :  1  sec                          #Moisture level exceed threshold. Sprinkler is triggered.
+Sprinkler On :  1  sec                          
+         #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  178
 Sprinkler On :  2  sec
 Mosture:  178
@@ -136,12 +149,15 @@ Sprinkler On :  6  sec
 Mosture:  252
 Sprinkler On :  7  sec
 Mosture:  79
-Moisture Max Reached: Stop Sprinkler         #Moisture level below threshold. Sprinkler is OFF.
+Moisture Max Reached: Stop Sprinkler         
+           #Moisture level below threshold. Sprinkler is OFF.
  Arduino:Moisture_Level:  81
-Alert Delay Counting:  23.7768690586         #Alert counter continued. No alert is allowed.
+Alert Delay Counting:  23.7768690586         
+           #Alert counter continued. No alert is allowed.
 Sprinkler Off
  Arduino:Moisture_Level:  81
-Alert Delay Counting:  26.6507439613         #Alert counter continued. No alert is allowed.
+Alert Delay Counting:  26.6507439613         
+          #Alert counter continued. No alert is allowed.
 Sprinkler Off
  Arduino:Moisture_Level:  82
 Alert Delay Counting:  29.4959590435
@@ -216,11 +232,13 @@ Sprinkler Off
 Alert Delay Counting:  94.4824841022
 Sprinkler Off
  Arduino:Moisture_Level:  85
-Alert Delay Counting:  97.3082709312                     #Alert counter continued. No alert is allowed.
+Alert Delay Counting:  97.3082709312                     
+           #Alert counter continued. No alert is allowed.
 Sprinkler Off
  Arduino:Moisture_Level:  86
 Alert Delay Counting:  100.086416006
-Alert Delay Counting Ended. Waiting to send Alert Again  #Alert counter ended. Waiting for alert.
+Alert Delay Counting Ended. Waiting to send Alert Again  
+           #Alert counter ended. Waiting for alert.
 Sprinkler Off
  Arduino:Moisture_Level:  85
 Sprinkler Off
