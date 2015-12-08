@@ -5,7 +5,7 @@ Moisture Threshold : 120
 *Sprinkler will on whenever the Threshold is more than 120
 
 Email Alert Frequency : 100 secs (For demonstration)
-*Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.::
+*Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.
 
 ```ruby
 Requesting Ubidots token
@@ -18,9 +18,9 @@ Sprinkler Off
  Arduino:Moisture_Level:  113
 Sprinkler Off
  Arduino:Moisture_Level:  191         
-Alert Sent: Alert Delay Counting Started    #Moisture level exceeded threshold. Email sent. Alert counter is started.
+Alert Sent: Alert Delay Counting Started    #Moisture level exceeded threshold. Email sent. Alert counter is started.::
 Alert Delay Counting:  3.24293804169   
-Sprinkler On :  1  sec                      #Moisture level exceed threshold. Sprinkler is triggered.
+Sprinkler On :  1  sec                      #Moisture level exceed threshold. Sprinkler is triggered.::
 Mosture:  188
 Sprinkler On :  2  sec
 Mosture:  186
