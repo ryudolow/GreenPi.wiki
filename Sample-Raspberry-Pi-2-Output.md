@@ -11,7 +11,7 @@ Ubidots Output after the project
 
 ![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/AlertEvery100secs_zpsferz52fd.png)
 
-```python
+```c++
 Requesting Ubidots token
  Arduino:Moisture_Level:  113
 Sprinkler Off
