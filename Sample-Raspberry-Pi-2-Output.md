@@ -5,7 +5,7 @@ Moisture Threshold : 120
 *Sprinkler will on whenever the Threshold is more than 120
 
 Email Alert Frequency : 100 secs (For demonstration)
-*Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.
+*Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.::
 
 ```ruby
 Requesting Ubidots token
