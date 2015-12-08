@@ -41,6 +41,6 @@ Below are all the required setup to make the system works.
 * Configure i2C Communication and testing. ([Links](Configure-Arduino-i2c-Slave-Communication))
 * Run i2C data acquisition and relay control program.([Links](Final-Arduino-Slave-Program))
 
-##i2c Testing
+##For i2c Communication Testing 
 * Test Arduino i2c slave communication. ([Links](Configure-Arduino-i2c-Slave-Communication))
 * Test Raspberry PI 2 i2c slave Communication. ([Links](Configure-Raspberry-Pi-2-for-i2c-master-communication))
