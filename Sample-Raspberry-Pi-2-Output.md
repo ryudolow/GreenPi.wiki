@@ -22,7 +22,7 @@ Alert Sent: Alert Delay Counting Started
           #Moisture level exceeded threshold. Email sent. Alert counter is started.
 Alert Delay Counting:  3.24293804169   
 Sprinkler On :  1  sec                      
-            #Moisture level exceed threshold. Sprinkler is triggered.
+          #Moisture level exceed threshold. Sprinkler is triggered.
 Mosture:  188
 Sprinkler On :  2  sec
 Mosture:  186
