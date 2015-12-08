@@ -7,6 +7,10 @@ Moisture Threshold : 120
 Email Alert Frequency : 100 secs (For demonstration)
 *Email alert will send in interval of 100 secs, regardless of moisture level to prevent spamming of emails.
 
+Ubidots Output after the project
+
+![](http://i1078.photobucket.com/albums/w492/Alex_Low_Wai_Yee/AlertEvery100secs_zpsqahqaipo.png)
+
 ```python
 Requesting Ubidots token
  Arduino:Moisture_Level:  113
